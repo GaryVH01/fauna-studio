@@ -1,15 +1,17 @@
 /* Hero Section */
 .hero {
   min-height: 100vh;
-  max-width: 1280px;
-  margin: 0 auto;
+  width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 8rem 2rem 4rem;
   position: relative;
+  background-image: linear-gradient(rgba(5, 15, 30, 0.9), rgba(15, 25, 40, 0.9)), url('/montagnewhite.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .hero::before {
@@ -19,12 +21,19 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: radial-gradient(
-    circle at 50% 50%,
-    rgba(77, 158, 255, 0.1) 0%,
-    transparent 50%
-  );
+  background: radial-gradient(circle at 50% 50%,
+      rgba(77, 158, 255, 0.1) 0%,
+      transparent 50%);
   pointer-events: none;
+}
+
+.hero-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 0 2rem;
 }
 
 .hero h1 {
@@ -33,19 +42,22 @@
   margin-bottom: 1.5rem;
   line-height: 1.2;
   max-width: 1200px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 .hero p {
   font-size: 1.3rem;
   color: #b8c5d6;
   max-width: 800px;
-  margin-bottom: 3rem;
+  margin: 3rem auto;
   line-height: 1.6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
 .cta-buttons {
   display: flex;
   gap: 1.5rem;
+  justify-content: center;
 }
 
 .btn {
